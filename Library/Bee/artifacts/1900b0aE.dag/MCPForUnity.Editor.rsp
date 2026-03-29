@@ -1,0 +1,611 @@
+-target:library
+-out:"Library/Bee/artifacts/1900b0aE.dag/MCPForUnity.Editor.dll"
+-refout:"Library/Bee/artifacts/1900b0aE.dag/MCPForUnity.Editor.ref.dll"
+-define:UNITY_2022_3_62
+-define:UNITY_2022_3
+-define:UNITY_2022
+-define:TUANJIE_1_8_4
+-define:TUANJIE_1_8
+-define:TUANJIE_1
+-define:UNITY_5_3_OR_NEWER
+-define:UNITY_5_4_OR_NEWER
+-define:UNITY_5_5_OR_NEWER
+-define:UNITY_5_6_OR_NEWER
+-define:UNITY_2017_1_OR_NEWER
+-define:UNITY_2017_2_OR_NEWER
+-define:UNITY_2017_3_OR_NEWER
+-define:UNITY_2017_4_OR_NEWER
+-define:UNITY_2018_1_OR_NEWER
+-define:UNITY_2018_2_OR_NEWER
+-define:UNITY_2018_3_OR_NEWER
+-define:UNITY_2018_4_OR_NEWER
+-define:UNITY_2019_1_OR_NEWER
+-define:UNITY_2019_2_OR_NEWER
+-define:UNITY_2019_3_OR_NEWER
+-define:UNITY_2019_4_OR_NEWER
+-define:UNITY_2020_1_OR_NEWER
+-define:UNITY_2020_2_OR_NEWER
+-define:UNITY_2020_3_OR_NEWER
+-define:UNITY_2021_1_OR_NEWER
+-define:UNITY_2021_2_OR_NEWER
+-define:UNITY_2021_3_OR_NEWER
+-define:UNITY_2022_1_OR_NEWER
+-define:UNITY_2022_2_OR_NEWER
+-define:UNITY_2022_3_OR_NEWER
+-define:TUANJIE_2022_3_OR_NEWER
+-define:TUANJIE_1_0_OR_NEWER
+-define:TUANJIE_1_1_OR_NEWER
+-define:TUANJIE_1_2_OR_NEWER
+-define:TUANJIE_1_3_OR_NEWER
+-define:TUANJIE_1_4_OR_NEWER
+-define:TUANJIE_1_5_OR_NEWER
+-define:TUANJIE_1_6_OR_NEWER
+-define:TUANJIE_1_7_OR_NEWER
+-define:TUANJIE_1_8_OR_NEWER
+-define:PLATFORM_ARCH_64
+-define:UNITY_64
+-define:UNITY_INCLUDE_TESTS
+-define:ENABLE_AR
+-define:ENABLE_AUDIO
+-define:ENABLE_CACHING
+-define:ENABLE_CLOTH
+-define:ENABLE_EVENT_QUEUE
+-define:ENABLE_MICROPHONE
+-define:ENABLE_MULTIPLE_DISPLAYS
+-define:ENABLE_PHYSICS
+-define:ENABLE_TEXTURE_STREAMING
+-define:ENABLE_VIRTUALTEXTURING
+-define:ENABLE_LZMA
+-define:ENABLE_UNITYEVENTS
+-define:ENABLE_VR
+-define:ENABLE_WEBCAM
+-define:ENABLE_UNITYWEBREQUEST
+-define:ENABLE_WWW
+-define:ENABLE_CLOUD_SERVICES
+-define:ENABLE_CLOUD_SERVICES_ADS
+-define:ENABLE_CLOUD_SERVICES_USE_WEBREQUEST
+-define:ENABLE_CLOUD_SERVICES_CRASH_REPORTING
+-define:ENABLE_CLOUD_SERVICES_PURCHASING
+-define:ENABLE_CLOUD_SERVICES_ANALYTICS
+-define:ENABLE_CLOUD_SERVICES_BUILD
+-define:ENABLE_EDITOR_GAME_SERVICES
+-define:ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT
+-define:ENABLE_CLOUD_LICENSE
+-define:ENABLE_EDITOR_HUB_LICENSE
+-define:ENABLE_WEBSOCKET_CLIENT
+-define:ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API
+-define:ENABLE_DIRECTOR_AUDIO
+-define:ENABLE_DIRECTOR_TEXTURE
+-define:ENABLE_MANAGED_JOBS
+-define:ENABLE_MANAGED_TRANSFORM_JOBS
+-define:ENABLE_MANAGED_ANIMATION_JOBS
+-define:ENABLE_MANAGED_AUDIO_JOBS
+-define:ENABLE_MANAGED_UNITYTLS
+-define:INCLUDE_DYNAMIC_GI
+-define:ENABLE_SCRIPTING_GC_WBARRIERS
+-define:PLATFORM_SUPPORTS_MONO
+-define:RENDER_SOFTWARE_CURSOR
+-define:ENABLE_VIDEO
+-define:ENABLE_ACCELERATOR_CLIENT_DEBUGGING
+-define:ENABLE_NAVIGATION_PACKAGE_DEBUG_VISUALIZATION
+-define:ENABLE_NAVIGATION_HEIGHTMESH_RUNTIME_SUPPORT
+-define:ENABLE_NAVIGATION_UI_REQUIRES_PACKAGE
+-define:PLATFORM_STANDALONE
+-define:TEXTCORE_1_0_OR_NEWER
+-define:PLATFORM_STANDALONE_WIN
+-define:UNITY_STANDALONE_WIN
+-define:UNITY_STANDALONE
+-define:UNITY_UGP_API
+-define:ENABLE_RUNTIME_GI
+-define:ENABLE_MOVIES
+-define:ENABLE_NETWORK
+-define:ENABLE_NVIDIA
+-define:ENABLE_CRUNCH_TEXTURE_COMPRESSION
+-define:ENABLE_OUT_OF_PROCESS_CRASH_HANDLER
+-define:ENABLE_CLUSTER_SYNC
+-define:ENABLE_CLUSTERINPUT
+-define:PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP
+-define:GFXDEVICE_WAITFOREVENT_MESSAGEPUMP
+-define:UNITY_GPU_DRIVEN_PIPELINE
+-define:UNITY_VIRTUAL_SHADOW_MAP
+-define:UNITY_TUANJIEGI
+-define:PLATFORM_INITIALIZES_MEMORY_MANAGER_EXPLICITLY
+-define:ENABLE_MONO
+-define:NET_4_6
+-define:NET_UNITY_4_8
+-define:ENABLE_PROFILER
+-define:DEBUG
+-define:TRACE
+-define:UNITY_ASSERTIONS
+-define:UNITY_EDITOR
+-define:UNITY_EDITOR_64
+-define:UNITY_EDITOR_WIN
+-define:ENABLE_SCRIPTS_ENCRYPTON
+-define:ENABLE_UNITY_COLLECTIONS_CHECKS
+-define:ENABLE_BURST_AOT
+-define:UNITY_TEAM_LICENSE
+-define:ENABLE_CUSTOM_RENDER_TEXTURE
+-define:ENABLE_DIRECTOR
+-define:ENABLE_LOCALIZATION
+-define:ENABLE_SPRITES
+-define:ENABLE_TERRAIN
+-define:ENABLE_TILEMAP
+-define:ENABLE_TIMELINE
+-define:ENABLE_LEGACY_INPUT_MANAGER
+-define:TEXTCORE_FONT_ENGINE_1_5_OR_NEWER
+-define:CSHARP_7_OR_LATER
+-define:CSHARP_7_3_OR_NEWER
+-define:UNITY_EDITOR_ONLY_COMPILATION
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEditor.Graphs.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.CoreModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.DeviceSimulatorModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.DiagnosticsModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.EditorToolbarModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.GraphViewModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.HMISimulatorModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.PresetsUIModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.QuickSearchModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.SceneTemplateModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.SceneViewModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreFontEngineModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreTextEngineModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.UIBuilderModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsSamplesModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEditor.UnityConnectModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.AccessibilityModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.AIModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.AndroidAppViewModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.AndroidJNIModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.AnimationModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.ARModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.AssetBundleModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.AudioModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.AutoStreamingModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.ClothModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterInputModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterRendererModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.ContentLoadModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.CrashReportingModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.DirectorModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.DSPGraphModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.GameCenterModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.GIModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.GridModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.HotReloadModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.ImageConversionModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.IMGUIModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.InfinityModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.InputLegacyModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.InputModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.InstantAssetModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.JSONSerializeModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.LocalizationModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.NVIDIAModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.OcclusionCullingModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.OpenHarmonyJSModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.ParticleSystemModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.PerformanceReportingModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.Physics2DModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.ProfilerModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.PropertiesModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.ScreenCaptureModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.SharedInternalsModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteMaskModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteShapeModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.StreamingModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.SubstanceModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.SubsystemsModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainPhysicsModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreFontEngineModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreTextEngineModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.TextRenderingModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.TextureManagerModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.TilemapModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.TLSModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.TuanjieGIModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UIElementsModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UIModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UmbraModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsCommonModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConnectModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UnityCurlModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UnityTestProtocolModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAssetBundleModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAudioModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestTextureModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestWWWModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.VehiclesModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.VFXModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.VideoModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.VirtualTexturingModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.VRModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.WindModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Managed/UnityEngine/UnityEngine.XRModule.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/PlaybackEngines/WeixinMiniGameSupport/UnityEditor.WeixinMiniGame.Extensions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/Microsoft.Win32.Primitives.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/netstandard.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.AppContext.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Buffers.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Collections.Concurrent.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Collections.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Collections.NonGeneric.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Collections.Specialized.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ComponentModel.Annotations.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ComponentModel.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ComponentModel.EventBasedAsync.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ComponentModel.Primitives.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ComponentModel.TypeConverter.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Console.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Data.Common.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Diagnostics.Contracts.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Diagnostics.Debug.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Diagnostics.FileVersionInfo.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Diagnostics.Process.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Diagnostics.StackTrace.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Diagnostics.TextWriterTraceListener.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Diagnostics.Tools.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Diagnostics.TraceSource.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Drawing.Primitives.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Dynamic.Runtime.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Globalization.Calendars.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Globalization.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Globalization.Extensions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.IO.Compression.ZipFile.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.IO.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.IO.FileSystem.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.IO.FileSystem.DriveInfo.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.IO.FileSystem.Primitives.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.IO.FileSystem.Watcher.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.IO.IsolatedStorage.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.IO.MemoryMappedFiles.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.IO.Pipes.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.IO.UnmanagedMemoryStream.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Linq.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Linq.Expressions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Linq.Parallel.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Linq.Queryable.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Memory.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.Http.Rtc.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.NameResolution.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.NetworkInformation.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.Ping.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.Primitives.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.Requests.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.Security.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.Sockets.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.WebHeaderCollection.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.WebSockets.Client.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Net.WebSockets.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ObjectModel.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Reflection.DispatchProxy.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Reflection.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Reflection.Emit.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Reflection.Emit.ILGeneration.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Reflection.Emit.Lightweight.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Reflection.Extensions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Reflection.Primitives.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Resources.Reader.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Resources.ResourceManager.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Resources.Writer.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.CompilerServices.VisualC.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.Extensions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.Handles.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.InteropServices.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.InteropServices.RuntimeInformation.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.InteropServices.WindowsRuntime.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.Numerics.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.Serialization.Formatters.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.Serialization.Json.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.Serialization.Primitives.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Runtime.Serialization.Xml.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Security.Claims.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Security.Cryptography.Algorithms.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Security.Cryptography.Csp.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Security.Cryptography.Encoding.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Security.Cryptography.Primitives.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Security.Cryptography.X509Certificates.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Security.Principal.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Security.SecureString.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ServiceModel.Duplex.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ServiceModel.Http.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ServiceModel.NetTcp.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ServiceModel.Primitives.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ServiceModel.Security.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Text.Encoding.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Text.Encoding.Extensions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Text.RegularExpressions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Threading.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Threading.Overlapped.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Threading.Tasks.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Threading.Tasks.Extensions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Threading.Tasks.Parallel.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Threading.Thread.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Threading.ThreadPool.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Threading.Timer.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.ValueTuple.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Xml.ReaderWriter.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Xml.XDocument.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Xml.XmlDocument.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Xml.XmlSerializer.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Xml.XPath.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Facades/System.Xml.XPath.XDocument.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/Microsoft.CSharp.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/mscorlib.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.ComponentModel.Composition.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Core.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Data.DataSetExtensions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Data.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Drawing.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.IO.Compression.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.IO.Compression.FileSystem.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Net.Http.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Numerics.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Numerics.Vectors.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Runtime.Serialization.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Transactions.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Xml.dll"
+-r:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/TuanjieReferenceAssemblies/tuanjie-4.8-api/System.Xml.Linq.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/MCPForUnity.Runtime.ref.dll"
+-analyzer:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Tools/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
+-analyzer:"C:/Program Files/Tuanjie/Hub/Editor/2022.3.62t6/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/AssemblyInfo.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/AntigravityConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/CherryStudioConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/ClaudeCodeConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/ClaudeDesktopConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/ClineConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/CodeBuddyCliConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/CodexConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/CopilotCliConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/CursorConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/GeminiCliConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/KiloCodeConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/KiroConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/OpenCodeConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/QwenCodeConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/RiderConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/TraeConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/VSCodeConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/VSCodeInsidersConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/Configurators/WindsurfConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/IMcpClientConfigurator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/McpClientConfiguratorBase.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Clients/McpClientRegistry.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Constants/AuthConstants.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Constants/EditorPrefKeys.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Constants/HealthStatus.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Dependencies/DependencyManager.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Dependencies/Models/DependencyCheckResult.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Dependencies/Models/DependencyStatus.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Dependencies/PlatformDetectors/IPlatformDetector.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Dependencies/PlatformDetectors/LinuxPlatformDetector.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Dependencies/PlatformDetectors/MacOSPlatformDetector.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Dependencies/PlatformDetectors/PlatformDetectorBase.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Dependencies/PlatformDetectors/WindowsPlatformDetector.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/External/Tommy.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/AssetPathUtility.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/CodexConfigHelper.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/ComponentOps.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/ConfigJsonBuilder.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/EditorWindowScreenshotUtility.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/ExecPath.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/GameObjectLookup.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/GameObjectSerializer.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/HttpEndpointUtility.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/MaterialOps.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/McpConfigurationHelper.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/McpJobStateStore.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/McpLog.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/McpLogRecord.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/ObjectResolver.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/Pagination.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/ParamCoercion.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/PortManager.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/PrefabUtilityHelper.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/ProjectIdentityUtility.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/PropertyConversion.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/RendererHelpers.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/RenderPipelineUtility.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/Response.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/StringCaseUtility.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/TelemetryHelper.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/TextureOps.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/ToolParams.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/UnityJsonSerializer.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/UnityTypeResolver.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Helpers/VectorParsing.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/McpCiBoot.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/MenuItems/MCPForUnityMenu.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Migrations/LegacyServerSrcMigration.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Migrations/StdIoVersionMigration.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Models/Command.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Models/McpClient.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Models/McpConfig.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Models/MCPConfigServer.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Models/MCPConfigServers.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Models/McpStatus.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Editor/ActiveTool.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Editor/EditorState.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Editor/Selection.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Editor/ToolStates.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Editor/Windows.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/McpForUnityResourceAttribute.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/MenuItems/GetMenuItems.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Project/Layers.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Project/ProjectInfo.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Project/Tags.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Scene/CamerasResource.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Scene/GameObjectResource.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Scene/RendererFeaturesResource.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Scene/RenderingStatsResource.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Scene/VolumesResource.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Resources/Tests/GetTests.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/BridgeControlService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/ClientConfigurationService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/EditorConfigurationCache.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/EditorPrefsWindowService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/EditorStateCache.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/HttpAutoStartHandler.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/HttpBridgeReloadHandler.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/IBridgeControlService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/IClientConfigurationService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/IPackageDeploymentService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/IPackageUpdateService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/IPathResolverService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/IPlatformService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/IResourceDiscoveryService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/IServerManagementService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/ITestRunnerService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/IToolDiscoveryService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/McpEditorShutdownCleanup.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/MCPServiceLocator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/PackageDeploymentService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/PackageJobManager.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/PackageUpdateService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/PathResolverService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/PlatformService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/ResourceDiscoveryService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Server/IPidFileManager.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Server/IProcessDetector.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Server/IProcessTerminator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Server/IServerCommandBuilder.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Server/ITerminalLauncher.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Server/PidFileManager.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Server/ProcessDetector.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Server/ProcessTerminator.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Server/ServerCommandBuilder.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Server/TerminalLauncher.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/ServerManagementService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/TestJobManager.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/TestRunnerNoThrottle.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/TestRunnerService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/TestRunStatus.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/ToolDiscoveryService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Transport/IMcpTransportClient.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Transport/TransportCommandDispatcher.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Transport/TransportManager.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Transport/Transports/StdioBridgeHost.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Transport/Transports/StdioTransportClient.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Transport/Transports/WebSocketTransportClient.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Services/Transport/TransportState.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Setup/McpForUnitySkillInstaller.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Setup/RoslynInstaller.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Setup/SetupWindowService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Setup/SkillSyncService.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Animation/AnimatorControl.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Animation/AnimatorRead.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Animation/ClipCreate.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Animation/ClipPresets.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Animation/ControllerBlendTrees.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Animation/ControllerCreate.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Animation/ControllerLayers.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Animation/ManageAnimation.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/BatchExecute.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Build/BuildJob.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Build/BuildRunner.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Build/BuildSettingsHelper.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Build/BuildTargetMapping.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Cameras/CameraConfigure.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Cameras/CameraControl.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Cameras/CameraCreate.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Cameras/CameraHelpers.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Cameras/ManageCamera.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/CommandRegistry.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ExecuteMenuItem.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/FindGameObjects.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/ComponentResolver.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/GameObjectComponentHelpers.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/GameObjectCreate.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/GameObjectDelete.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/GameObjectDuplicate.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/GameObjectHandlers.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/GameObjectLookAt.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/GameObjectModify.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/GameObjectMoveRelative.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/ManageGameObject.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GameObjects/ManageGameObjectCommon.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/GetTestJob.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Graphics/GraphicsHelpers.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Graphics/LightBakingOps.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Graphics/ManageGraphics.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Graphics/RendererFeatureOps.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Graphics/RenderingStatsOps.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Graphics/RenderPipelineOps.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Graphics/SkyboxOps.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Graphics/VolumeOps.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/JsonUtil.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageAsset.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageBuild.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageComponents.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageEditor.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageMaterial.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManagePackages.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageScene.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageScript.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageScriptableObject.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageShader.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageTexture.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ManageUI.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/McpForUnityToolAttribute.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Prefabs/ManagePrefabs.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ProBuilder/ManageProBuilder.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ProBuilder/ProBuilderMeshUtils.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ProBuilder/ProBuilderSmoothing.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/ReadConsole.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/RefreshUnity.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/RunTests.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/UnityReflect.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/LineCreate.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/LineRead.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/LineWrite.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/ManageVFX.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/ManageVfxCommon.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/ParticleCommon.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/ParticleControl.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/ParticleRead.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/ParticleWrite.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/TrailControl.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/TrailRead.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/TrailWrite.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/VfxGraphAssets.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/VfxGraphCommon.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/VfxGraphControl.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/VfxGraphRead.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Tools/Vfx/VfxGraphWrite.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Windows/Components/Advanced/McpAdvancedSection.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Windows/Components/ClientConfig/McpClientConfigSection.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Windows/Components/Connection/McpConnectionSection.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Windows/Components/Resources/McpResourcesSection.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Windows/Components/Tools/McpToolsSection.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Windows/Components/Validation/McpValidationSection.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Windows/EditorPrefs/EditorPrefsWindow.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Windows/MCPForUnityEditorWindow.cs"
+"C:/Users/33407/Downloads/unity-mcp-main/unity-mcp-main/MCPForUnity/Editor/Windows/MCPSetupWindow.cs"
+-langversion:9.0
+/deterministic
+/optimize+
+/debug:portable
+/nologo
+/RuntimeMetadataVersion:v4.0.30319
+/nowarn:0169
+/nowarn:0649
+/nowarn:0282
+/nowarn:1701
+/nowarn:1702
+/utf8output
+/preferreduilang:en-US
+/additionalfile:"Library/Bee/artifacts/1900b0aE.dag/MCPForUnity.Editor.UnityAdditionalFile.txt"
